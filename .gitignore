@@ -1,0 +1,43 @@
+# ============================================
+# ARCHIVOS A IGNORAR EN GIT
+# ============================================
+
+# Datos (archivos grandes)
+data/raw/*.csv
+data/processed/*.csv
+
+# Modelos guardados (pesados)
+models/*.pkl
+models/*.json
+
+# Predicciones generadas
+predicciones_resultados.csv
+resultados_*.csv
+
+# Archivos de Python
+*.pyc
+*.pyo
+__pycache__/
+*.so
+
+# Entornos virtuales
+venv/
+.env
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+*.log
